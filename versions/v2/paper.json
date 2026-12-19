@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 71218,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "17dd2937cfe844f16911e885527a9b002ef95c3eb22a08510afb459ccb078431",
+      "sha256": "17dd2937cfe844f16911e885527a9b002ef95c3eb22a08510afb459ccb078431"
+    },
+    "source": {
+      "bytes": 5590,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "1272764203b10b676683f088896e5758a784ff6a2e368d081c23d0edc4cc2c33",
+      "sha256": "1272764203b10b676683f088896e5758a784ff6a2e368d081c23d0edc4cc2c33"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Levinstein’s negative answer (26 November 2026, Theorem 1) to the second question of Manna and Mandal’s Problem 7.10 (arXiv:2611.27642v1, §7.4, p. 15) to every odd prime p. With the number of subgroups of order p and the Sylow index both fixed, (H1) holds at every prime while a central subgroup of order p has arbitrarily many cyclic overgroups of order p². A cyclic permutation makes the pth power constant on each nontrivial coset of an abelian subgroup. The same count gives the exact threshold for a Hamiltonian path or cycle in this family.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/FiniteGroups/StructureGraphs/MannaMandalSylowBoundsRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 71218,
+      "sha256": "17dd2937cfe844f16911e885527a9b002ef95c3eb22a08510afb459ccb078431",
+      "url": "/api/v1/collected-papers/manna-mandal-2026-sylow-bounds/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T12:20:42.051476755Z",
+    "record": "manna-mandal-2026-sylow-bounds",
+    "repository_name": "10.5281-zenodo.25417428-unbounded-violations-of-the-sylow-child-bound-in-manna-and-mandal-s",
+    "source": {
+      "bytes": 5590,
+      "sha256": "1272764203b10b676683f088896e5758a784ff6a2e368d081c23d0edc4cc2c33",
+      "url": "/api/v1/collected-papers/manna-mandal-2026-sylow-bounds/files/source?version=2"
+    },
+    "title": "Unbounded violations of the Sylow child bound in Manna and Mandal's question. An extension of Levinstein's counterexample to every odd prime",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T12:20:42.051476755Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "manna-mandal-2026-sylow-bounds"
+  }
+}

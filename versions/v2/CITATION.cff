@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Unbounded violations of the Sylow child bound in Manna and Mandal's question. An extension of Levinstein's counterexample to every odd prime"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/manna-mandal-2026-sylow-bounds?version=2"
+license: "CC-BY-4.0"
